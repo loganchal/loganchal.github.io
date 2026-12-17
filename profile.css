@@ -200,3 +200,12 @@ header > .language-switch[hidden]{display:none}
 
 /* Match the other topic headings and the shared 20px panel gap. */
 .paper-category>.published-paper{margin:0 0 20px}
+
+/* Keep three language choices on the existing header without crowding small screens. */
+html[lang=fr] .profile-main .area-link h3{font-size:clamp(26px,2.6vw,36px);overflow-wrap:break-word}
+@media(max-width:720px){html[lang=fr] .profile-main .area-link h3{font-size:clamp(30px,8.4vw,40px)}}
+@media(max-width:440px){
+  .inner-page .inner-header-translated{flex-wrap:wrap;row-gap:0}
+  .inner-header-translated .language-switch{height:auto}
+  .inner-header-translated .language-switch button{min-height:36px}
+}
