@@ -27,7 +27,15 @@
 #machine-learning [lang="mi"]{display:none}
 html[lang="mi"] #machine-learning [lang="en"]{display:none}
 html[lang="mi"] #machine-learning [lang="mi"]{display:inline}
-@media(max-width:720px){</style>
+/* Match the painted research tiles in their hover, focus and touch states. */
+#machine-learning{background:#304b45;color:#f7f4e9}
+#machine-learning:hover,#machine-learning:focus-visible{background:#304b45}
+#machine-learning .area-number,#machine-learning .area-bottom{color:#e1e8df}
+#machine-learning .area-preview{object-position:center 48%}
+#machine-learning::after{display:block;background:linear-gradient(to top,rgba(9,27,23,.70),rgba(9,27,23,.16) 88%)}
+#machine-learning:is(:hover,:focus-visible) :is(h3,.area-number,.area-bottom){color:#fffdf5;text-shadow:0 1px 3px #15221f,0 2px 10px #15221fcc}
+@media(hover:none){#machine-learning :is(h3,.area-number,.area-bottom){color:#fffdf5;text-shadow:0 1px 3px #15221f,0 2px 10px #15221fcc}}
+</style>
 </head>
 <body>
 <a class="skip" data-i18n="skip" href="#profile">Skip to profile</a>
@@ -62,7 +70,7 @@ html[lang="mi"] #machine-learning [lang="mi"]{display:inline}
 </a>
 <a class="area-link" href="https://huggingface.co/datasets/loganchalm/WaveGym" id="machine-learning">
 <span class="area-number">03</span><h3><span lang="en">Machine Learning</span><span lang="mi">Ako ā-mīhini</span></h3>
-<span class="area-bottom"><span>WaveGym · Hugging Face</span><span aria-hidden="true" class="area-arrow"><svg viewBox="0 0 48 48" width="44" height="44" focusable="false"><path d="M5 43 42 6M29 9l13-3-3 13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter"/></svg></span></span><img alt="Alfred Sisley, The Seine at Bougival, 1876" class="area-preview" data-active="true" decoding="async" loading="lazy" src="/assets/impressionist/seine.webp"/>
+<span class="area-bottom"><span>WaveGym dataset</span><span aria-hidden="true" class="area-arrow"><svg viewBox="0 0 48 48" width="44" height="44" focusable="false"><path d="M5 43 42 6M29 9l13-3-3 13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter"/></svg></span></span><img alt="Alfred Sisley, The Seine at Bougival, 1876" class="area-preview" data-active="true" decoding="async" loading="lazy" src="/assets/impressionist/seine.webp"/>
 </a>
 </div>
 </div>
